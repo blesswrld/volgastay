@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "listing-1",
+    "slug": "listing-1",
+    "title": "Светлая студия у Кремля",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Центр",
+    "lat": 55.796,
+    "lng": 49.166000000000004,
+    "pricePerNight": 3200,
+    "rating": 4.5,
+    "reviewCount": 12,
+    "guestsMax": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-1-0/800/600",
+      "https://picsum.photos/seed/listing-1-1/800/600",
+      "https://picsum.photos/seed/listing-1-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-1-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-1-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-2",
+    "slug": "listing-2",
+    "title": "Панорамная двушка на Баумана",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Кремлёвская",
+    "lat": 55.829658839392316,
+    "lng": 49.12204992971748,
+    "pricePerNight": 4050,
+    "rating": 4.6,
+    "reviewCount": 15,
+    "guestsMax": 3,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-2-0/800/600",
+      "https://picsum.photos/seed/listing-2-1/800/600",
+      "https://picsum.photos/seed/listing-2-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-2-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-2-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-3",
+    "slug": "listing-3",
+    "title": "Уютный лофт с видом на Казанку",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Вахитовский",
+    "lat": 55.832371897073024,
+    "lng": 49.05458667479787,
+    "pricePerNight": 4900,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "guestsMax": 4,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-3-0/800/600",
+      "https://picsum.photos/seed/listing-3-1/800/600",
+      "https://picsum.photos/seed/listing-3-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-3-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-3-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-4",
+    "slug": "listing-4",
+    "title": "Семейная квартира у метро",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Авиастроительный",
+    "lat": 55.80164480032239,
+    "lng": 49.062444061747996,
+    "pricePerNight": 5750,
+    "rating": 4.8,
+    "reviewCount": 21,
+    "guestsMax": 5,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-4-0/800/600",
+      "https://picsum.photos/seed/listing-4-1/800/600",
+      "https://picsum.photos/seed/listing-4-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-4-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-4-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-5",
+    "slug": "listing-5",
+    "title": "Минималистичный апарт у набережной",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Советский",
+    "lat": 55.765727900187684,
+    "lng": 49.134111000278025,
+    "pricePerNight": 6600,
+    "rating": 4.9,
+    "reviewCount": 24,
+    "guestsMax": 2,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-5-0/800/600",
+      "https://picsum.photos/seed/listing-5-1/800/600",
+      "https://picsum.photos/seed/listing-5-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-5-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-5-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-6",
+    "slug": "listing-6",
+    "title": "Просторная трёшка для компании",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Приволжский",
+    "lat": 55.75764302901347,
+    "lng": 49.16459525754368,
+    "pricePerNight": 7450,
+    "rating": 4.5,
+    "reviewCount": 27,
+    "guestsMax": 3,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-6-0/800/600",
+      "https://picsum.photos/seed/listing-6-1/800/600",
+      "https://picsum.photos/seed/listing-6-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-6-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-6-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-7",
+    "slug": "listing-7",
+    "title": "Дизайнерская студия в историческом доме",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Ново-Савиновский",
+    "lat": 55.78482338007204,
+    "lng": 49.109237325233764,
+    "pricePerNight": 8300,
+    "rating": 4.6,
+    "reviewCount": 30,
+    "guestsMax": 4,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-7-0/800/600",
+      "https://picsum.photos/seed/listing-7-1/800/600",
+      "https://picsum.photos/seed/listing-7-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-10"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-7-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-7-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-8",
+    "slug": "listing-8",
+    "title": "Квартира с террасой и видом на город",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Центр",
+    "lat": 55.82227946394875,
+    "lng": 49.049136703872136,
+    "pricePerNight": 9150,
+    "rating": 4.7,
+    "reviewCount": 33,
+    "guestsMax": 5,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-8-0/800/600",
+      "https://picsum.photos/seed/listing-8-1/800/600",
+      "https://picsum.photos/seed/listing-8-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-8-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-8-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-9",
+    "slug": "listing-9",
+    "title": "Тихая однушка во дворе-колодце",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Кремлёвская",
+    "lat": 55.83557432986493,
+    "lng": 49.07234094455437,
+    "pricePerNight": 3200,
+    "rating": 4.8,
+    "reviewCount": 36,
+    "guestsMax": 2,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-9-0/800/600",
+      "https://picsum.photos/seed/listing-9-1/800/600",
+      "https://picsum.photos/seed/listing-9-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-9-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-9-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-10",
+    "slug": "listing-10",
+    "title": "Современный апарт с коворкинг-зоной",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Вахитовский",
+    "lat": 55.81248473940967,
+    "lng": 49.14485578031923,
+    "pricePerNight": 4050,
+    "rating": 4.9,
+    "reviewCount": 39,
+    "guestsMax": 3,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-10-0/800/600",
+      "https://picsum.photos/seed/listing-10-1/800/600",
+      "https://picsum.photos/seed/listing-10-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-10-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-10-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-11",
+    "slug": "listing-11",
+    "title": "Квартира рядом с Кремлёвской набережной",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Авиастроительный",
+    "lat": 55.77423915556442,
+    "lng": 49.160446806887016,
+    "pricePerNight": 4900,
+    "rating": 4.5,
+    "reviewCount": 42,
+    "guestsMax": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-11-0/800/600",
+      "https://picsum.photos/seed/listing-11-1/800/600",
+      "https://picsum.photos/seed/listing-11-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-11-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-11-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-12",
+    "slug": "listing-12",
+    "title": "Стильная двушка в новом ЖК",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Советский",
+    "lat": 55.75600039173797,
+    "lng": 49.096273133810016,
+    "pricePerNight": 5750,
+    "rating": 4.6,
+    "reviewCount": 45,
+    "guestsMax": 5,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-12-0/800/600",
+      "https://picsum.photos/seed/listing-12-1/800/600",
+      "https://picsum.photos/seed/listing-12-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-12-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-12-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-13",
+    "slug": "listing-13",
+    "title": "Апартаменты для длительного отдыха",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Приволжский",
+    "lat": 55.77453708327998,
+    "lng": 49.04634934248897,
+    "pricePerNight": 6600,
+    "rating": 4.7,
+    "reviewCount": 48,
+    "guestsMax": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-13-0/800/600",
+      "https://picsum.photos/seed/listing-13-1/800/600",
+      "https://picsum.photos/seed/listing-13-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-13-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-13-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-14",
+    "slug": "listing-14",
+    "title": "Компактная студия для пары",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Ново-Савиновский",
+    "lat": 55.81280668147306,
+    "lng": 49.08381390416821,
+    "pricePerNight": 7450,
+    "rating": 4.8,
+    "reviewCount": 51,
+    "guestsMax": 3,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-14-0/800/600",
+      "https://picsum.photos/seed/listing-14-1/800/600",
+      "https://picsum.photos/seed/listing-14-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-14-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-14-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-15",
+    "slug": "listing-15",
+    "title": "Просторный лофт с высокими потолками",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Центр",
+    "lat": 55.83562429422779,
+    "lng": 49.15378114821752,
+    "pricePerNight": 8300,
+    "rating": 4.9,
+    "reviewCount": 54,
+    "guestsMax": 4,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-15-0/800/600",
+      "https://picsum.photos/seed/listing-15-1/800/600",
+      "https://picsum.photos/seed/listing-15-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-15-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-15-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-16",
+    "slug": "listing-16",
+    "title": "Квартира у парка Горького",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Кремлёвская",
+    "lat": 55.822011513606284,
+    "lng": 49.15374889818884,
+    "pricePerNight": 9150,
+    "rating": 4.5,
+    "reviewCount": 57,
+    "guestsMax": 5,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-16-0/800/600",
+      "https://picsum.photos/seed/listing-16-1/800/600",
+      "https://picsum.photos/seed/listing-16-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-16-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-16-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-17",
+    "slug": "listing-17",
+    "title": "Уютный гостевой дом в центре",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Вахитовский",
+    "lat": 55.7844838673334,
+    "lng": 49.083764400449745,
+    "pricePerNight": 3200,
+    "rating": 4.6,
+    "reviewCount": 60,
+    "guestsMax": 2,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-17-0/800/600",
+      "https://picsum.photos/seed/listing-17-1/800/600",
+      "https://picsum.photos/seed/listing-17-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-17-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-17-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-18",
+    "slug": "listing-18",
+    "title": "Двушка с детской зоной",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Авиастроительный",
+    "lat": 55.757544100324814,
+    "lng": 49.04635510814425,
+    "pricePerNight": 4050,
+    "rating": 4.7,
+    "reviewCount": 63,
+    "guestsMax": 3,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-18-0/800/600",
+      "https://picsum.photos/seed/listing-18-1/800/600",
+      "https://picsum.photos/seed/listing-18-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-18-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-18-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-19",
+    "slug": "listing-19",
+    "title": "Студия у университета",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Советский",
+    "lat": 55.76596051012913,
+    "lng": 49.09632572214055,
+    "pricePerNight": 4900,
+    "rating": 4.8,
+    "reviewCount": 66,
+    "guestsMax": 4,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-19-0/800/600",
+      "https://picsum.photos/seed/listing-19-1/800/600",
+      "https://picsum.photos/seed/listing-19-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-19-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-19-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-20",
+    "slug": "listing-20",
+    "title": "Пентхаус-студия с панорамой",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Приволжский",
+    "lat": 55.80199508838652,
+    "lng": 49.16046917586537,
+    "pricePerNight": 5750,
+    "rating": 4.9,
+    "reviewCount": 69,
+    "guestsMax": 5,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-20-0/800/600",
+      "https://picsum.photos/seed/listing-20-1/800/600",
+      "https://picsum.photos/seed/listing-20-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-10"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-20-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-20-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-21",
+    "slug": "listing-21",
+    "title": "Квартира в казанском стиле",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Ново-Савиновский",
+    "lat": 55.8325178100291,
+    "lng": 49.14481515933972,
+    "pricePerNight": 6600,
+    "rating": 4.5,
+    "reviewCount": 72,
+    "guestsMax": 2,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-21-0/800/600",
+      "https://picsum.photos/seed/listing-21-1/800/600",
+      "https://picsum.photos/seed/listing-21-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-21-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-21-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-22",
+    "slug": "listing-22",
+    "title": "Апарт с отдельным входом",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Центр",
+    "lat": 55.829466225541445,
+    "lng": 49.072296843447134,
+    "pricePerNight": 7450,
+    "rating": 4.6,
+    "reviewCount": 75,
+    "guestsMax": 3,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-22-0/800/600",
+      "https://picsum.photos/seed/listing-22-1/800/600",
+      "https://picsum.photos/seed/listing-22-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03"
+    ],
+    "host": {
+      "name": "Марат",
+      "avatar": "https://i.pravatar.cc/150?u=marat",
+      "responseTime": "в течение 30 мин"
+    },
+    "reviews": [
+      {
+        "id": "listing-22-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-22-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-23",
+    "slug": "listing-23",
+    "title": "Светлая двушка у озера Кабан",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Кремлёвская",
+    "lat": 55.79564594762838,
+    "lng": 49.0491537308626,
+    "pricePerNight": 8300,
+    "rating": 4.7,
+    "reviewCount": 78,
+    "guestsMax": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-23-0/800/600",
+      "https://picsum.photos/seed/listing-23-1/800/600",
+      "https://picsum.photos/seed/listing-23-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05"
+    ],
+    "host": {
+      "name": "Динара",
+      "avatar": "https://i.pravatar.cc/150?u=dinara",
+      "responseTime": "в течение 2 часов"
+    },
+    "reviews": [
+      {
+        "id": "listing-23-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-23-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-24",
+    "slug": "listing-24",
+    "title": "Квартира для удалённой работы",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Вахитовский",
+    "lat": 55.76215118383299,
+    "lng": 49.109290535741,
+    "pricePerNight": 9150,
+    "rating": 4.8,
+    "reviewCount": 81,
+    "guestsMax": 5,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer",
+      "ac",
+      "balcony",
+      "elevator"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-24-0/800/600",
+      "https://picsum.photos/seed/listing-24-1/800/600",
+      "https://picsum.photos/seed/listing-24-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07"
+    ],
+    "host": {
+      "name": "Ильдар",
+      "avatar": "https://i.pravatar.cc/150?u=ildar",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-24-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-24-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  },
+  {
+    "id": "listing-25",
+    "slug": "listing-25",
+    "title": "Романтическая студия с балконом",
+    "description": "Стильная квартира в Казани с продуманным интерьером, полностью оборудованной кухней и быстрым Wi‑Fi.",
+    "district": "Авиастроительный",
+    "lat": 55.75977686551973,
+    "lng": 49.16460669804994,
+    "pricePerNight": 3200,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "guestsMax": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "wifi",
+      "parking",
+      "kitchen",
+      "washer"
+    ],
+    "images": [
+      "https://picsum.photos/seed/listing-25-0/800/600",
+      "https://picsum.photos/seed/listing-25-1/800/600",
+      "https://picsum.photos/seed/listing-25-2/800/600"
+    ],
+    "blockedDates": [
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05"
+    ],
+    "host": {
+      "name": "Алина",
+      "avatar": "https://i.pravatar.cc/150?u=alina",
+      "responseTime": "в течение часа"
+    },
+    "reviews": [
+      {
+        "id": "listing-25-r1",
+        "author": "Екатерина",
+        "date": "2025-11-12",
+        "rating": 5,
+        "text": "Отличное расположение, чисто и уютно."
+      },
+      {
+        "id": "listing-25-r2",
+        "author": "Руслан",
+        "date": "2025-10-03",
+        "rating": 4,
+        "text": "Всё как на фото."
+      }
+    ]
+  }
+]
